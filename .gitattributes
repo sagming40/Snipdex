@@ -1,0 +1,13 @@
+# 저장소 안 텍스트는 전부 LF로 통일
+* text=auto eol=lf
+
+# Windows 스크립트는 CRLF여야 제대로 돈다
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# 줄 끝 변환하면 깨지는 것들
+*.png binary
+*.ico binary
+*.icns binary
+*.db binary

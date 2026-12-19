@@ -1,0 +1,27 @@
+# Node · Vite
+node_modules/
+dist/
+*.local
+*.log
+
+# Rust · Tauri
+src-tauri/target/
+# Tauri가 빌드 때 만드는 권한 스키마
+src-tauri/gen/schemas/
+
+# 개발용 DB와 SQLite가 옆에 만드는 파일
+*.db
+*.db-shm
+*.db-wal
+
+# 환경 변수(sqlx DATABASE_URL 등) — 비밀값이 들어갈 수 있다
+.env
+.env.*
+!.env.example
+
+# 편집기 · OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
