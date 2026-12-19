@@ -35,8 +35,9 @@ M2 이후는 방향만 적었다. 범위(M0)가 정해지면 작업을 채운다
 - [x] 코드 편집기 실측 · 고르기 — [결정 0003](decisions/0003-code-editor-codemirror-shiki.md), [코드 편집기 실측](research/editor-size/README.md) *(계획에 없던 작업)*
 - [x] 저장소 · 설정 파일(`.editorconfig` · `.gitattributes` · `.gitignore`) · 첫 문서 세트
 - [x] [요구사항](REQUIREMENTS.md): 기능 25개(M 11 · S 6 · L 8) · 하지 않을 것 · 크게 보면(공유 · 시니어 설명 · 어시스턴트). 금지어 검사는 지금 안 살림
-- [ ] 디자인 방향 한 문장 + `DESIGN.md`: 화면 목록 · 이동 · 빈 상태 / 오류 · 색 · 서체
-- [ ] `mockups/`: 시안 여러 개를 나란히 비교하고 하나를 고른다
+- [x] [목업](mockups/README.md): 시안 A 표본실 · B 탐험 도감 · C 여백 메모를 Duet이 그리고, 사용자가 B를 골랐다 — [결정 0004](decisions/0004-design-direction-field-guide.md)
+- [x] [화면 디자인](DESIGN.md) 첫 판: 방향 한 문장 · 화면 목록 · 색 · 글꼴 · 움직임 · 문구
+- [ ] 베이스캠프(첫 화면) 보강 시안 — DESIGN 9장
 - **완료 기준**: REQUIREMENTS에 M(MVP) 기능이 번호로 있고, 사용자가 고른 목업이 DESIGN에 확정 값으로 옮겨져 있다.
 
 ### M1 · 뼈대

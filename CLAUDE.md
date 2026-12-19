@@ -59,10 +59,10 @@
 | [개발 계획](docs/PLAN.md) | 목표, 단계와 완료 기준, 진행 현황 |
 | [개발 일지](docs/DEVLOG.md) | 겪은 일 · 막힌 일 · 배운 것 (최신이 위) |
 | [요구사항](docs/REQUIREMENTS.md) | 기능 번호 · 우선순위 M/S/L · 하지 않을 것 |
+| [화면 디자인](docs/DESIGN.md) | 방향 · 화면 목록 · 색 · 글꼴 · 움직임 · 문구 (규격의 단일 출처) |
+| [목업](docs/mockups/README.md) | 화면 시안 HTML. 채택은 B 탐험 도감 |
 | [결정 기록](docs/decisions/README.md) | 결정 하나 = 파일 하나 |
 | [코드 편집기 실측](docs/research/editor-size/README.md) | 코드 편집기 후보 실측 |
-
-화면이 생기면 `docs/DESIGN.md` + `docs/mockups/`를 더한다(전역 "문서 체계").
 
 ## 기기
 

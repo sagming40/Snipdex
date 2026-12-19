@@ -31,6 +31,7 @@ M1(뼈대)에서 채운다.
 |---|---|
 | [개발 계획](docs/PLAN.md) | 무엇을 어디까지 만드는지, 단계와 완료 기준, 진행 상황 |
 | [요구사항](docs/REQUIREMENTS.md) | 만들 기능과 만들지 않을 것 |
+| [화면 디자인](docs/DESIGN.md) | 탐험 도감 방향 · 색 · 글꼴 · 움직임 |
 | [개발 일지](docs/DEVLOG.md) | 만들면서 겪은 일 · 막힌 일 · 배운 것 |
 | [결정 기록](docs/decisions/README.md) | 왜 이 스택 · 이 방식으로 정했는지 |
 | [코드 편집기 실측](docs/research/editor-size/README.md) | 편집기 후보별 앱 크기 · 메모리를 잰 결과 |

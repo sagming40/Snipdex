@@ -12,3 +12,4 @@
 | [0001](0001-rebuild-from-csharp-repo.md) | 옛 C# 스니펫 저장소를 이어 가지 않고 Snipdex로 새로 짓는다 | 채택 |
 | [0002](0002-stack-tauri-svelte-sqlx.md) | 스택은 Tauri 2 + Svelte 5 + Rust · sqlx · SQLite | 채택 |
 | [0003](0003-code-editor-codemirror-shiki.md) | 코드 입력은 CodeMirror 6, 보기 색칠은 Shiki | 채택 |
+| [0004](0004-design-direction-field-guide.md) | 화면 방향은 탐험 도감(시안 B) | 채택 |
