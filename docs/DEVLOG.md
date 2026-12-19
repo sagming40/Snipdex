@@ -8,7 +8,7 @@
 | 항목 | 내용 |
 |---|---|
 | 단계 | M0 · 범위 · 화면 정하기 |
-| 진행 중 | 첫 문서 세트(CLAUDE.md · decisions · PLAN · DEVLOG · README)를 `docs/initial-set` 브랜치에 썼다. 확정되면 `main`에 합친다 |
+| 진행 중 | 첫 문서 세트를 확정해 `main`에 합쳤다 |
 | 다음에 할 일 | REQUIREMENTS(기능 M/S/L) → 디자인 방향 · DESIGN · mockups |
 | 기기별로 할 일 | 없음 (집 PC만 씀) |
 
@@ -40,15 +40,10 @@
 
 ### 이번 세션 커밋
 
-- `29d6699` chore: 줄 끝 · 편집기 · 무시 규칙 설정
-- `f087012` docs: 코드 편집기 실측 기록을 docs/research/editor-size로
-- `8b6c0c8` docs: CLAUDE.md — 프로젝트 규칙 · 스택 · 문서 지도
-- `b55e2e9` docs: decisions 0001 ~ 0003 — 새로 짓기 · 스택 · 코드 편집기
-- 이 블록과 PLAN · README 커밋
+- `91e03af` docs: 첫 문서 세트 · 설정 파일 — `docs/initial-set` 브랜치 커밋 6개(`29d6699` ~ `c58b0d9`)를 squash로 `main`에 합침. 브랜치는 원격에 남아 있다
 
 ### 다음에 할 일
 
-- `docs/initial-set`을 `main`에 합친다.
 - REQUIREMENTS: 기능 번호 · M/S/L · 하지 않을 것. 금지어 검사를 살릴지 묻는다.
 - 디자인 방향 한 문장 → DESIGN → mockups 시안 비교.
 - stack-research에 이번에 새로 본 칸(데스크톱 화면 프레임워크 · Rust SQLite 라이브러리 · 코드 편집기 실측)을 넣는다.
