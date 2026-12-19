@@ -45,6 +45,8 @@
 ### 이번 세션 커밋
 
 - `91e03af` docs: 첫 문서 세트 · 설정 파일 — `docs/initial-set` 브랜치 커밋 6개(`29d6699` ~ `c58b0d9`)를 squash로 `main`에 합침. 브랜치는 원격에 남아 있다
+- `26d464a` docs: REQUIREMENTS — 기능 25개 · 크게 보면
+- `7ef3760` docs: 화면 방향 — 시안 A · B · C 목업, B 탐험 도감 채택, DESIGN 첫 판 (`docs/design` squash)
 
 ### 다음에 할 일
 
