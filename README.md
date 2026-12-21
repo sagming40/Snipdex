@@ -8,7 +8,7 @@
 
 ## 상태
 
-**설계 중이다.** 아직 실행할 수 있는 코드가 없다. 진행 상황은 [개발 계획](docs/PLAN.md)에 있다.
+**뼈대까지 됐다.** 창이 뜨고, 화면에서 Rust 명령을 부르고, 설치 파일이 나온다. 스니펫 저장은 다음 단계다. 진행 상황은 [개발 계획](docs/PLAN.md)에 있다.
 
 ## 스택
 
@@ -23,7 +23,14 @@
 
 ## 실행
 
-M1(뼈대)에서 채운다.
+준비물: Windows, Node 24, Rust(MSVC) + Visual Studio C++ 빌드 도구.
+
+```powershell
+npm ci
+npx tauri dev
+```
+
+설치 파일은 `npx tauri build`로 만든다. `src-tauri/target/release/bundle/nsis/`에 `setup.exe`가 나온다.
 
 ## 문서
 

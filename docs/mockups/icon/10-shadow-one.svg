@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16214d"/><stop offset="1" stop-color="#070c20"/></linearGradient><clipPath id="tile"><rect x="32" y="32" width="960" height="960" rx="212"/></clipPath><filter id="g" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2024" height="2024"><feGaussianBlur stdDeviation="34"/></filter><radialGradient id="dawn" gradientUnits="userSpaceOnUse" cx="512" cy="560" r="620"><stop offset="0" stop-color="#4fe0bb"/><stop offset=".45" stop-color="#22808c"/><stop offset="1" stop-color="#14204c"/></radialGradient></defs>
+  <g clip-path="url(#tile)">
+  <rect width="1024" height="1024" fill="url(#night)"/>
+  <rect width="1024" height="1024" fill="url(#dawn)"/>
+  <path d="M512 402C512 330 604 320 604 236C604 168 556 132 500 132C444 132 410 164 402 206" fill="none" stroke="#050817" stroke-width="62" stroke-linecap="round"/>
+  <path d="M150 1024C150 700 250 398 512 398S874 700 874 1024Z" fill="#050817"/>
+  <g filter="url(#g)" fill="#5ff5c8"><ellipse cx="404" cy="664" rx="66" ry="100"/><ellipse cx="620" cy="664" rx="66" ry="100"/></g>
+  <g fill="#5ff5c8"><ellipse cx="404" cy="664" rx="62" ry="96"/><ellipse cx="620" cy="664" rx="62" ry="96"/></g>
+  <g fill="#050817"><ellipse cx="424" cy="650" rx="26" ry="46"/><ellipse cx="640" cy="650" rx="26" ry="46"/></g>
+  <g fill="#fff"><circle cx="410" cy="614" r="14"/><circle cx="626" cy="614" r="14"/></g>
+  </g>
+</svg>

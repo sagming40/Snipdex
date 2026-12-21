@@ -25,3 +25,6 @@ src-tauri/gen/schemas/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Claude Code 기기 전용 설정
+.claude/

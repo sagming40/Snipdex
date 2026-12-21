@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16214d"/><stop offset="1" stop-color="#070c20"/></linearGradient><clipPath id="tile"><rect x="32" y="32" width="960" height="960" rx="212"/></clipPath></defs>
+  <rect x="32" y="32" width="960" height="960" rx="212" fill="url(#night)"/>
+  <g clip-path="url(#tile)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#2c3a6b" stroke-width="630"/><path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#0c1433" stroke-width="586"/>
+    <path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#4a5f97" stroke-width="480"/><path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#0c1433" stroke-width="436"/>
+    <path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#8da6d6" stroke-width="330"/><path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#0c1433" stroke-width="286"/>
+    <path d="M676 352C632 268 540 244 474 256C392 270 344 324 350 384C362 500 672 492 680 640C684 724 614 772 540 776C454 780 376 742 342 664" stroke="#5ff5c8" stroke-width="116"/>
+  </g>
+</svg>

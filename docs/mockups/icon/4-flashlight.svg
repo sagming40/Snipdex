@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16214d"/><stop offset="1" stop-color="#070c20"/></linearGradient><clipPath id="tile"><rect x="32" y="32" width="960" height="960" rx="212"/></clipPath><filter id="g" filterUnits="userSpaceOnUse" x="-500" y="-500" width="2024" height="2024"><feGaussianBlur stdDeviation="46"/></filter><radialGradient id="disc"><stop offset="0" stop-color="#fffdf2"/><stop offset=".7" stop-color="#f3ead2"/><stop offset="1" stop-color="#d9f3dc"/></radialGradient>
+<linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="1000" x2="600" y2="460"><stop offset="0" stop-color="#5ff5c8" stop-opacity=".75"/><stop offset="1" stop-color="#5ff5c8" stop-opacity=".12"/></linearGradient><clipPath id="spot"><circle cx="600" cy="462" r="290"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+  <rect width="1024" height="1024" fill="url(#night)"/>
+  <g fill="none" stroke-width="72" stroke-linecap="round"><path d="M120 210h330" stroke="#25315f"/><path d="M530 210h350" stroke="#25315f"/><path d="M210 350h250" stroke="#25315f"/><path d="M540 350h220" stroke="#25315f"/><path d="M210 490h150" stroke="#25315f"/><path d="M440 490h330" stroke="#25315f"/><path d="M210 630h370" stroke="#25315f"/><path d="M660 630h260" stroke="#25315f"/><path d="M120 770h200" stroke="#25315f"/><path d="M400 770h300" stroke="#25315f"/></g>
+  <path d="M-60 1084L392 262L808 664Z" fill="url(#beam)"/>
+  <circle cx="600" cy="462" r="330" fill="#5ff5c8" opacity=".55" filter="url(#g)"/>
+  <circle cx="600" cy="462" r="290" fill="url(#disc)"/>
+  <g clip-path="url(#spot)" fill="none" stroke-width="72" stroke-linecap="round"><path d="M120 210h330" stroke="#23263a"/><path d="M530 210h350" stroke="#23263a"/><path d="M210 350h250" stroke="#23263a"/><path d="M540 350h220" stroke="#23263a"/><path d="M210 490h150" stroke="#23263a"/><path d="M440 490h330" stroke="#12b58a"/><path d="M210 630h370" stroke="#23263a"/><path d="M660 630h260" stroke="#23263a"/><path d="M120 770h200" stroke="#23263a"/><path d="M400 770h300" stroke="#23263a"/></g>
+  </g>
+</svg>

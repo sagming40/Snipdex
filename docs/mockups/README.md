@@ -34,6 +34,7 @@ Snipdex 화면 방향 후보 A · B · C를 순수 HTML · CSS · JS로 그린 �
 | `Library.desktop.html` | 목록 + 보기 (카테고리 · 검색 · 목록 / 색칠된 코드 · 설명 · 복사) |
 | `Write.desktop.html` | 적기 · 설명 저장 (저장 버튼을 누르면 장면이 바뀐다) |
 | `Directions.html` | 비교 보드 (A · B · C × 화면 셋, 넓은 창 · 좁은 창) |
+| `Icon.html` · `icon/*.svg` | 앱 아이콘 시안 31개 비교 보드. **채택은 22 단순한 얼굴**(2026-12-21, 규격은 DESIGN 4장). 나머지는 비교용. 바로 열린다 |
 | `shared.js` · `shared.css` | 공용 예시 데이터 · 코드 손 색칠 · 창 틀 · 목록/적기 공용 동작 |
 | `dir-a.css` · `dir-a.js` | A 표본실 스타일 · 장면 |
 | `dir-b.css` · `dir-b.js` | B 탐험 도감 스타일 · 장면 |

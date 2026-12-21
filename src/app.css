@@ -1,0 +1,13 @@
+/* DESIGN 4장 색 ─ 당장 사용하는 2개만 먼저 둔다 */
+:root {
+  --night: #0a1128;
+  --text: #dfe6f5;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
