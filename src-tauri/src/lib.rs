@@ -1,3 +1,7 @@
+mod db;
+
+use tauri::Manager;
+
 // 화면에서 invoke('greet', { name })로 부르는 명령
 #[tauri::command]
 fn greet(name: &str) -> Result<String, String> {
@@ -20,6 +24,10 @@ pub fn run() {
                         .build(),
                 )?;
             }
+            let dir = app.path().app_data_dir()?;
+            // setup은 async가 아니라서 여기서 기다린다
+            let pool = tauri::async_runtime::block_on(db::open(&dir))?;
+            app.manage(pool);
             Ok(())
         })
         // 화면에서 부를 수 있는 명령 목록 (axum의 route 등록 자리)
