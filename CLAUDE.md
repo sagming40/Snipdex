@@ -71,3 +71,4 @@
 |---|---|
 | 집 PC | `D:\_dev\Snipdex` |
 | 회사 PC | `D:\_dev\Snipdex` |
+| 노트북 | `C:\_dev\Snipdex` |
