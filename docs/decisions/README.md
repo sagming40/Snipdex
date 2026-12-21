@@ -13,3 +13,4 @@
 | [0002](0002-stack-tauri-svelte-sqlx.md) | 스택은 Tauri 2 + Svelte 5 + Rust · sqlx · SQLite | 채택 |
 | [0003](0003-code-editor-codemirror-shiki.md) | 코드 입력은 CodeMirror 6, 보기 색칠은 Shiki | 채택 |
 | [0004](0004-design-direction-field-guide.md) | 화면 방향은 탐험 도감(시안 B) | 채택 |
+| [0005](0005-single-snippet-table.md) | 설명은 스니펫과 같은 테이블에 두고, 채집 순번은 자동 증가 기본 키로 한다 | 채택 |
